@@ -458,49 +458,69 @@
       color: var(--kepco-navy);
     }
 
-    /* Homepage Link Card */
+    /* Bottom Links Row (Homepage + LinkedIn) */
+    .bottom-links {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
     .home-link-card {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 8px;
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-md);
-      padding: 15px 18px;
+      padding: 13px 14px;
       text-decoration: none;
       color: var(--text-primary);
       box-shadow: 0 4px 14px rgba(0, 39, 84, 0.05);
       transition: transform 0.12s ease, border-color 0.15s ease;
+      min-width: 0;
     }
 
     .home-link-card:active {
-      transform: scale(0.98);
+      transform: scale(0.97);
       border-color: var(--kepco-blue);
     }
 
     .home-link-left {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .home-link-text {
+      min-width: 0;
     }
 
     .home-link-title {
-      font-size: 14.5px;
+      font-size: 13.5px;
       font-weight: 700;
       color: var(--text-primary);
       line-height: 1.3;
     }
 
     .home-link-url {
-      font-size: 12.5px;
+      font-size: 11.5px;
       font-weight: 500;
       color: var(--kepco-blue);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .home-link-arrow {
       color: var(--text-muted);
       flex-shrink: 0;
+    }
+
+    .linkedin-icon {
+      background: #EBF4FB;
+      color: #0A66C2;
     }
 
     /* Footer */
@@ -761,26 +781,48 @@
       </div>
     </section>
 
-    <!-- Homepage Link -->
-    <a href="https://yangkoon.com" target="_blank" rel="noopener noreferrer" class="home-link-card">
-      <div class="home-link-left">
-        <div class="info-icon" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="2" y1="12" x2="22" y2="12"></line>
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-          </svg>
+    <!-- Bottom Links (Homepage + LinkedIn) -->
+    <div class="bottom-links">
+      <a href="https://yangkoon.com" target="_blank" rel="noopener noreferrer" class="home-link-card">
+        <div class="home-link-left">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
+          <div class="home-link-text">
+            <div class="home-link-title">홈페이지</div>
+            <div class="home-link-url">yangkoon.com</div>
+          </div>
         </div>
-        <div>
-          <div class="home-link-title">홈페이지</div>
-          <div class="home-link-url">yangkoon.com</div>
+        <svg class="home-link-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="7" y1="17" x2="17" y2="7"></line>
+          <polyline points="7 7 17 7 17 17"></polyline>
+        </svg>
+      </a>
+
+      <a href="https://www.linkedin.com/in/yangkoon/" target="_blank" rel="noopener noreferrer" class="home-link-card">
+        <div class="home-link-left">
+          <div class="info-icon linkedin-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </div>
+          <div class="home-link-text">
+            <div class="home-link-title">LinkedIn</div>
+            <div class="home-link-url">in/yangkoon</div>
+          </div>
         </div>
-      </div>
-      <svg class="home-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-        <line x1="7" y1="17" x2="17" y2="7"></line>
-        <polyline points="7 7 17 7 17 17"></polyline>
-      </svg>
-    </a>
+        <svg class="home-link-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="7" y1="17" x2="17" y2="7"></line>
+          <polyline points="7 7 17 7 17 17"></polyline>
+        </svg>
+      </a>
+    </div>
 
     <footer class="footer">
       한국전력공사 · 양승규 모바일 명함
