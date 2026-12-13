@@ -458,6 +458,51 @@
       color: var(--kepco-navy);
     }
 
+    /* Homepage Link Card */
+    .home-link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 15px 18px;
+      text-decoration: none;
+      color: var(--text-primary);
+      box-shadow: 0 4px 14px rgba(0, 39, 84, 0.05);
+      transition: transform 0.12s ease, border-color 0.15s ease;
+    }
+
+    .home-link-card:active {
+      transform: scale(0.98);
+      border-color: var(--kepco-blue);
+    }
+
+    .home-link-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .home-link-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .home-link-url {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--kepco-blue);
+    }
+
+    .home-link-arrow {
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
     /* Footer */
     .footer {
       text-align: center;
@@ -715,6 +760,27 @@
         </div>
       </div>
     </section>
+
+    <!-- Homepage Link -->
+    <a href="https://cv.yangkoon.com" target="_blank" rel="noopener noreferrer" class="home-link-card">
+      <div class="home-link-left">
+        <div class="info-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="home-link-title">홈페이지</div>
+          <div class="home-link-url">cv.yangkoon.com</div>
+        </div>
+      </div>
+      <svg class="home-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="7" y1="17" x2="17" y2="7"></line>
+        <polyline points="7 7 17 7 17 17"></polyline>
+      </svg>
+    </a>
 
     <footer class="footer">
       한국전력공사 · 양승규 모바일 명함
